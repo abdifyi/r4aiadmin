@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ready for AI: Project Gantt Chart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">YAAACE · Ready for AI</p>
+  <h1>Project Gantt Chart</h1>
+  <p class="sub">SOWs signed the week of November 30, 2026. Project work runs January 1 to December 31, 2027.</p>
+  <div class="bar">
+    <div class="seg" id="own" role="group" aria-label="Owner"></div>
+    <div class="seg" id="zoom" role="group" aria-label="Zoom"><button type="button" data-z="fit" aria-pressed="true">Full year</button><button type="button" data-z="wide" aria-pressed="false">Detail</button></div>
+    <button type="button" class="plain" id="fold">Collapse all</button>
+    <button type="button" class="plain" id="reset" hidden>Reset dates</button>
+    <div class="legend"><span><i style="background:var(--phase)"></i>Phase</span><span><i style="background:var(--bar)"></i>Task</span><span><i class="lm" style="background:var(--mile)"></i>Milestone</span></div>
+  </div>
+  <div class="chart" id="chart"><div class="inner" id="inner"></div></div>
+</div>
+<div id="tip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
